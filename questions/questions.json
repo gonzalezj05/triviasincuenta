@@ -1,0 +1,152 @@
+[
+  {
+    "question": "¿Cuál es su color favorito? (Aparte del aqua)",
+    "options": ["rosa", "negro", "azul", "amarillo"],
+    "answer": 2
+  },
+  {
+    "question": "¿Cuál es su película favorita?",
+    "options": ["Muerte en un funeral", "La vida es bella", "Volver al futuro", "Rápidos y furiosos"],
+    "answer": 0
+  },
+  {
+    "question": "¿Qué serie puede mirar hasta el cansancio?",
+    "options": ["The Nanny", "ALF", "The Big Bang Theory", "Friends"],
+    "answer": 0
+  },
+  {
+    "question": "¿A qué recital fue por primera vez?",
+    "options": ["Los Pericos", "Los Fabulosos Cadillacs", "Depeche Mode", "Roxette"],
+    "answer": 3
+  },
+  {
+    "question": "¿Cuál es su segundo nombre?",
+    "options": ["No tiene", "María", "Carolina", "Analía"],
+    "answer": 3
+  },
+  {
+    "question": "¿Qué sabor de helado prefiere?",
+    "options": ["menta", "dulce de leche", "chocolate", "frutilla"],
+    "answer": 3
+  },
+  {
+    "question": "¿Cuánto calza Nati?",
+    "options": ["35", "36", "37", "38"],
+    "answer": 2
+  },
+  {
+    "question": "¿Quién es su \"crush\" famoso?",
+    "options": ["Brad Pitt", "Leonardo Sbaraglia", "Joaquín Furriel", "George Clooney"],
+    "answer": 2
+  },
+  {
+    "question": "¿A qué recital asistió por última vez?",
+    "options": ["Los Piojos", "Coti", "Los Fabulosos Cadillacs", "Red Hot Chili Peppers"],
+    "answer": 1
+  },
+  {
+    "question": "Nati es...",
+    "options": ["team invierno?", "team verano?"],
+    "answer": 0
+  },
+  {
+    "question": "¿Cuál es su trago favorito?",
+    "options": ["Campari Orange", "Fernet", "Gin Tonic", "Caip"],
+    "answer": 0
+  },
+  {
+    "question": "Banda favorita de los 80...",
+    "options": ["Virus", "Los Abuelos de la Nada", "Sumo", "Los Fabulosos Cadillacs"],
+    "answer": 0
+  },
+  {
+    "question": "Nati prefiere...",
+    "options": ["té", "café", "mate"],
+    "answer": 0
+  },
+  {
+    "question": "Nati prefiere...",
+    "options": ["dulce", "salado"],
+    "answer": 0
+  },
+  {
+    "question": "¿Cuál es la actividad física favorita de Nati?",
+    "options": ["boxeo", "rollear y andar en bici", "correr", "gimnasio"],
+    "answer": 1
+  },
+  {
+    "question": "Heroína favorita...?",
+    "options": ["She-ra", "La Mujer Biónica", "La Mujer Maravilla", "Sarah Connor"],
+    "answer": 2
+  },
+  {
+    "question": "Aparte del rock nacional, a Nati le gusta...",
+    "options": ["el tango", "el reggaetón", "la cumbia", "el folklore"],
+    "answer": 3
+  },
+  {
+    "question": "Frase que repite frecuentemente...",
+    "options": ["\"si no me tienen fe...\"", "\"El que avisa no traiciona\"", "\"Ah bueno...\"", "\"A llorar a la iglesia\""],
+    "answer": 1
+  },
+  {
+    "question": "¿Cuántos tatuajes tiene?",
+    "options": ["ninguno", "uno", "dos", "tres"],
+    "answer": 1
+  },
+  {
+    "question": "Tiene fobia a...",
+    "options": ["no tiene", "cucarachas", "arañas", "ratas"],
+    "answer": 3
+  },
+  {
+    "question": "Nati prefiere...",
+    "options": ["cine", "teatro", "ninguno"],
+    "answer": 1
+  },
+  {
+    "question": "A Nati le gusta más...",
+    "options": ["cantar", "bailar", "juegos de mesa", "dibujar"],
+    "answer": 2
+  },
+  {
+    "question": "Cuando era chica Nati quería ser...",
+    "options": ["Profe de Inglés", "Contadora", "Profe de Literatura", "Abogada"],
+    "answer": 3
+  },
+  {
+    "question": "Comida favorita...?",
+    "options": ["sushi", "milanesas", "pizza", "sopa"],
+    "answer": 2
+  },
+  {
+    "question": "Nati prefiere...",
+    "options": ["Gatos", "Perros", "Conejos", "Pajaritos"],
+    "answer": 1
+  },
+  {
+    "question": "¿Cuál es su golosina / dulce favorito?",
+    "options": ["copos de azúcar", "pirulines", "pochoclos", "caramelos"],
+    "answer": 2
+  },
+  {
+    "question": "Red social que más le gusta...",
+    "options": ["Facebook", "Instagram", "WhatsApp", "TikTok"],
+    "answer": 1
+  },
+  {
+    "question": "¿Cuántos piercings tiene Nati?",
+    "options": ["ninguno", "uno", "dos", "tres"],
+    "answer": 0
+  },
+  {
+    "question": "Aroma favorito...",
+    "options": ["jazmín", "lavanda", "a pasto recién cortado", "cítricos"],
+    "answer": 2
+  },
+  {
+    "question": "Nati prefiere...",
+    "options": ["un picnic", "un restaurante", "comer en casa"],
+    "answer": 0
+  }
+]

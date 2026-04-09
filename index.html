@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego de Preguntas</title>
+
+  <link rel="stylesheet" href="styles/styles.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1 class="title-game">Trivia Nati</h1>
+      <h2 class="title-game">#sin cuenta</h2>
+      <div class="divider"></div>
+    </header>
+
+    <!-- Pantalla inicio -->
+    <section id="start-screen" class="screen">
+      <input type="text" id="player-name" placeholder="Ingrese su nombre" />
+      <button id="start-btn">Comenzar</button>
+    </section>
+
+    <!-- Pantalla quiz -->
+    <section id="quiz-screen" class="screen hidden">
+      <h2 id="question"></h2>
+      <div id="options"></div>
+      <p id="progress"></p>
+    </section>
+
+    <!-- Pantalla resultado -->
+    <section id="result-screen" class="screen hidden">
+      <h2 id="result-text"></h2>
+      <p class="thanks">Gracias por participar.</p>
+    </section>
+
+    <!-- Leaderboard -->
+    <section class="leaderboard">
+      <h3>Top 5</h3>
+      <ul id="leaderboard-list"></ul>
+    </section>
+
+  </div>
+
+  <!-- Supabase (si después lo usás) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- TU JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
